@@ -1,0 +1,16 @@
+.grid {
+    width: 606px;
+    height: 606px;
+    /* 1+200+1+1+200+1+1+200+1 이라서 600이아니라 606임 */
+    display: flex;
+    flex-wrap: wrap;
+}
+.square {
+    width: 200px;
+    height: 200px;
+    border: solid #000 1px;
+}
+.mole {
+    background-image: url("./KakaoTalk_20251027_134558884.jpg");
+    background-size: cover;
+}
